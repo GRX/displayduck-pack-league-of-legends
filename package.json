@@ -4,8 +4,8 @@
     "development": "node ../../../npm/packages/compiler/bin/displayduck-compile-pack.js --pack-dir . --watch"
   },
   "devDependencies": {
-    "@displayduck/base": "^0.1.0",
-    "@displayduck/compiler": "^0.1.0"
+    "@displayduck/base": "^0.2.2",
+    "@displayduck/compiler": "^0.2.4"
   },
   "main": "./dist/livestats.js"
 }
